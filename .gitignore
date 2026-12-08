@@ -1,0 +1,23 @@
+# Quartus project folders and build output (recreated by scripts/build.ps1)
+quartus/
+db/
+incremental_db/
+output_files/
+*.qws
+
+# ModelSim work folders and transcripts (recreated by the run_*.ps1 scripts)
+sim/
+sim_top/
+sim_gate/
+work/
+transcript
+*.wlf
+modelsim.ini
+
+# Generated logs and tables
+results/*
+!results/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
